@@ -1,0 +1,92 @@
+{
+  "22AFCAE7": {
+    "session_id": "22AFCAE7",
+    "title": "동창 모임",
+    "creator": "박민수",
+    "expected_count": 5,
+    "created_at": "2025-07-31T21:51:23.991204",
+    "expires_at": "2025-08-01T21:51:23.991226",
+    "status": "collecting",
+    "participants": [],
+    "conditions": {
+      "budget_range": [
+        15000,
+        40000
+      ],
+      "food_categories": [
+        "한식",
+        "술집"
+      ],
+      "meeting_time": "저녁 (17:00-21:00)",
+      "transport_mode": "대중교통",
+      "special_requirements": [
+        "단체석"
+      ],
+      "memo": "대학 동창들과의 즐거운 시간!"
+    },
+    "share_urls": {
+      "join": "/join/22AFCAE7",
+      "dashboard": "/dashboard/22AFCAE7"
+    }
+  },
+  "188602A6": {
+    "session_id": "188602A6",
+    "title": "생일 파티",
+    "creator": "최지영",
+    "expected_count": 6,
+    "created_at": "2025-07-31T21:51:23.991264",
+    "expires_at": "2025-08-01T21:51:23.991265",
+    "status": "collecting",
+    "participants": [],
+    "conditions": {
+      "budget_range": [
+        15000,
+        40000
+      ],
+      "food_categories": [
+        "양식",
+        "카페"
+      ],
+      "meeting_time": "저녁 (17:00-21:00)",
+      "transport_mode": "대중교통",
+      "special_requirements": [
+        "단체석"
+      ],
+      "memo": "생일 축하 모임입니다 🎂"
+    },
+    "share_urls": {
+      "join": "/join/188602A6",
+      "dashboard": "/dashboard/188602A6"
+    }
+  },
+  "BE243768": {
+    "session_id": "BE243768",
+    "title": "프로젝트 회식",
+    "creator": "이개발",
+    "expected_count": 3,
+    "created_at": "2025-07-31T21:51:23.991291",
+    "expires_at": "2025-08-01T21:51:23.991292",
+    "status": "collecting",
+    "participants": [],
+    "conditions": {
+      "budget_range": [
+        15000,
+        40000
+      ],
+      "food_categories": [
+        "중식",
+        "한식"
+      ],
+      "meeting_time": "저녁 (17:00-21:00)",
+      "transport_mode": "대중교통",
+      "special_requirements": [
+        "단체석"
+      ],
+      "memo": "프로젝트 완료 기념 회식"
+    },
+    "share_urls": {
+      "join": "/join/BE243768",
+      "dashboard": "/dashboard/BE243768"
+    }
+  }
+}
